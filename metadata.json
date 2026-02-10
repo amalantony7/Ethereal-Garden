@@ -1,0 +1,5 @@
+{
+  "name": "Ethereal Garden",
+  "description": "A magical interactive garden where clicking the ground grows unique, procedurally generated flowers with AI-generated botanical lore.",
+  "requestFramePermissions": []
+}
